@@ -139,7 +139,7 @@ require (
 	github.com/krisk/Fuse v7.5.0+incompatible // indirect
 	github.com/lipis/flag-icons v7.9.0 // indirect
 	github.com/razonyang/hb-mod-thanks v0.7.0 // indirect
-	github.com/tabler/tabler-icons v3.59.0+incompatible // indirect
+	github.com/tabler/tabler-icons v3.60.0+incompatible // indirect
 	github.com/twbs/bootstrap v5.3.9+incompatible // indirect
 	github.com/twbs/icons v1.13.2 // indirect
 )
